@@ -7,7 +7,7 @@
   --accent-dark: #23486f;
   --hairline: #d8dee6;
   --soft: #f5f7fa;
-  --content-width: 62rem;
+  --content-width: 64rem;
 }
 
 * {
@@ -111,10 +111,6 @@ h1 {
   white-space: nowrap;
 }
 
-.intro-text > p:not(.eyebrow) {
-  max-width: 43rem;
-}
-
 .profile-photo {
   width: 10rem;
   margin: 0;
@@ -196,18 +192,17 @@ h1 {
   transform: translate(-50%, -50%) rotate(0deg);
 }
 
+.content-section {
+  max-width: calc(100% - 10rem - clamp(2rem, 7vw, 5rem));
+}
+
 .section-body {
-  max-width: 54rem;
   padding: 0.8rem 0 1.25rem 1.48rem;
   animation: reveal-section 150ms ease-out;
 }
 
-.section-body > p:first-child {
-  max-width: 48rem;
-}
 
 .topic-list {
-  max-width: 46rem;
   padding-left: 1.15rem;
 }
 
@@ -259,6 +254,10 @@ h1 {
     gap: 1.5rem;
   }
 
+  .content-section {
+    max-width: calc(100% - 8rem - 1.5rem);
+  }
+
   .profile-photo {
     width: 8rem;
   }
@@ -271,6 +270,10 @@ h1 {
 
   .intro {
     grid-template-columns: 1fr;
+  }
+
+  .content-section {
+    max-width: 100%;
   }
 
   .profile-photo {
